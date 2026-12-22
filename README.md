@@ -1,109 +1,100 @@
-# 💫 About Me
+# Hi, I'm Liyabona Mendela 👋
 
-* 🎓 **Education & Background:**
+**Junior Software Engineer | Backend · Cloud · Web3 Protocols**
+
+* 🎓 **Education:**
+  * **Occupational Diploma in Software Engineering (NQF Level 6)** — WeThinkCode_ *(Dec 2026)*
   * **Bachelor of Business Administration** (Major: Economics, Minor: ICT) — Regenesys Business School
-  * **Software Engineering Trainee** (Occupational Diploma, NQF 6) — WeThinkCode_
-
 * ⚙️ **Core Focus:**
-  * High-Throughput Backend & Distributed Systems Architecture
-  * Web3 Protocols & Smart Contracts (EVM: Solidity/Vyper, Solana CLI & Anchor)
-  * DevOps, Containerization & Automated CI/CD Pipelines
-  * AI-Accelerated Engineering, System Design & Machine Learning (Azure AI-900 Certified)
+  * Concurrent backend APIs, payment rails, and distributed systems architecture
+  * Web3 & smart contracts (Solidity, Hardhat, OpenZeppelin Upgrades, x402 / EIP-3009, Solana / Anchor, Hedera, Celo)
+  * Linux, Docker, Azure, automated CI/CD, TDD/BDD, and AI-accelerated engineering
+* 🏛️ **Community:** Active member at **Africa's Blockchain Club** · Former WeThinkCode_ Peer Tutor
+* 🚀 **Open to:** Internship, junior, and graduate roles in backend, full-stack, cloud, or blockchain engineering
 
-* 🏛️ **Ecosystems & Research:**
-  * Member at **Africa's Blockchain Club**
-
-* 🌱 **Currently Building & Exploring:**
-  * High-throughput microservices with Spring Boot, FastAPI, and .NET
-  * Gas-efficient state-writing optimization on EVM and Solana programs
-  * Decoupled off-chain authentication layers for decentralized governance
-
----
-
-## 🌐 Connect & Links
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://liyabona-mendela.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/liyabona-mendela-496b91330/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liyabonamendela3@gmail.com)
+<p align="left">
+  <a href="https://liyabona-mendela.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/liyabona-mendela-496b91330/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:liyabonamendela3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-# 💻 Tech Stack
+## 🚀 Featured Projects
 
-### Languages & Systems
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Merchant & Payment Machine](https://github.com/SiphosihleSehume-ops/merch_pay)** | Dual-role merchant/customer payment platform & self-hosted x402 server supporting gasless EIP-3009 (`ZARK`/`USDC`) settlement, double-entry ledger, on-chain ERC-20 refunds, POPIA-minimised KYC, and idempotent webhooks. | `TypeScript` `Next.js` `Express` `Prisma` `PostgreSQL` `Solidity` `x402` |
+| **[Bridle](https://github.com/nyaks1/Bridle)** | ETHOnline 2026 hardware-confirmed policy firewall and HTTP 402 payment gateway for autonomous AI agents using two-tier ECDSA + Ledger Speculos signing and Hedera HCS audit trails. | `Python` `FastAPI` `Hedera HCS` `Ledger Speculos` `Solidity` |
+| **[ABC Pay](https://github.com/Africas-Blockchain-Club/abc_pay)** | South African crypto-to-fiat merchant payment gateway targeting instant ZAR settlement with JWT auth, Zod validation, and Vitest/Supertest API suites. | `TypeScript` `Next.js` `Express` `Prisma` `PostgreSQL` `Vitest` |
+| **[KasiCred](https://github.com/nyaks1/KasiCred)** | WhatsApp & QR-code proof-of-income platform helping informal South African street vendors build verifiable financial records anchored via SHA-256 hashes on Celo. | `Python` `FastAPI` `SQLite` `Solidity` `Celo` |
+| **[WeThinkVote](https://github.com/Liyacommits/wethinkvote)** | Blockchain-anchored university voting platform combining Sepolia smart contracts, an ASP.NET Core Web API, SignalR live WebSocket tallies, and an off-chain SQL voter verification layer. | `C#` `.NET 10` `SignalR` `Next.js` `Solidity` `Ethers.js` |
+| **[F1 Strategy Simulator](https://github.com/Liyacommits/f1_strategy_sim)** | Streamlit analytics dashboard and Python ingestion pipeline consuming OpenF1 telemetry with tyre-degradation models and Monte Carlo strategy simulation. | `Python` `Streamlit` `OpenF1 API` `pandas` |
+| **[Task Manager API](https://github.com/Liyacommits/Task_manager_api)** | RESTful CRUD service built with Spring Boot 4 and Java 21 featuring DTO validation, global `@RestControllerAdvice` error handling, H2, and OpenAPI/Swagger docs. | `Java 21` `Spring Boot 4` `OpenAPI` `Maven` |
 
-### Web3 & Blockchain
+---
+
+## 💻 Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![Bash Script](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-### Backend & Frameworks
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+### Backend, Frontend & Databases
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-
-### Frontend & UI
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Databases & ORM
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
 
-### Cloud, DevOps & Testing
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+### Web3, Cloud, DevOps & Testing
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
+![Hedera](https://img.shields.io/badge/Hedera-000000?style=for-the-badge&logo=hedera&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7)
-![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
-
-### Data Science, ML & Design
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 
 ---
 
-# 📊 GitHub Stats
+## 🏆 Certifications & Hackathons
+
+* **Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft *(2026)*
+* **Red Hat Enterprise Linux Fundamentals (RH024)** — Red Hat *(2026)*
+* **GenAI in Software Engineering** — WeThinkCode_ *(2026)*
+* **Intermediate & Intro to Machine Learning** — Kaggle *(2026)*
+* **Full Stack Developer Certificate** — FNB App Academy *(2025)*
+* **CS50's Introduction to AI with Python** — Harvard CS50 *(2022)*
+* **Hackathons:** ETHOnline 2026 · AfriHack · Google Cloud Buildathon · Entelect Hack-ademy
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=liyacommits&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com/?user=liyacommits&theme=dark&hide_border=false" alt="Streak Stats" />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=liyacommits&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </p>
-
-### ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="Random Dev Quote" />
-</p>
-
----
 
 <p align="center">
   <a href="https://visitcount.itsvg.in">
